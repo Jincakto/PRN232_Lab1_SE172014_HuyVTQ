@@ -22,7 +22,7 @@ services:
   api:
     build:
       context: .
-      dockerfile: PRN232.LMS.API/Dockerfile
+      dockerfile: Dockerfile
     container_name: prn232-lms-api
     restart: unless-stopped
     depends_on:
